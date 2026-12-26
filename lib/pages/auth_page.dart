@@ -80,7 +80,7 @@ class _AuthPageState extends State<AuthPage> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          'StudyPlanner',
+                          'KuliahMate',
                           style: TextStyle(
                             color: Colors.white,
                             fontSize: 24,
@@ -89,7 +89,7 @@ class _AuthPageState extends State<AuthPage> {
                           ),
                         ),
                         Text(
-                          'Navy Academic Workspace',
+                          'Atur Jadwal, Tugas, dan Catatan',
                           style: TextStyle(
                             color: Color(0xFFB3C7E6),
                             fontSize: 13,
@@ -114,7 +114,7 @@ class _AuthPageState extends State<AuthPage> {
               ),
               const SizedBox(height: 6),
               const Text(
-                'Satukan catatan kuliah, jadwal mingguan, dan tenggat tugas dalam satu tempat.',
+                'Aplikasi Pengatur Jadwal dan Tugas Mahasiswa Berbasis Mobile.',
                 style: TextStyle(color: Color(0xFFA9BEDB), fontSize: 14),
               ),
               const SizedBox(height: 24),
